@@ -1,0 +1,6 @@
+s1 = int(input("Enter the first number: "))
+s2 = int(input("Enter the second number: "))
+print(f"Addition: {s1+s2}")
+print(f"Subtraction: {s1-s2}")
+print(f"Multiplication: {s1*s2}")
+print(f"Division: {s1/s2}")
